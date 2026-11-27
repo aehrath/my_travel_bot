@@ -53,3 +53,6 @@ next-env.d.ts
 
 # Generated verbatim PDF.js worker, prepared before dev/build
 /public/pdf-worker/
+
+# Local editor settings
+.idea/
